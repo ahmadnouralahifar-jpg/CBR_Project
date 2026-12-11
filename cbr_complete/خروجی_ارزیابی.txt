@@ -1,0 +1,10 @@
+تعداد پرس‌وجو: 5 | پرونده‌های قابل مقایسه: 18
+{'query_id': 'Q1', 'verse': 'آل\u200cعمران ۱۰۳', 'lexical_tfidf_p_at_3': 0.6666666666666666, 'lexical_tfidf_top3': 'C23,C24,C22', 'semantic_ontology_p_at_3': 1.0, 'semantic_ontology_top3': 'C23,C24,C19', 'composite_p_at_3': 1.0, 'composite_top3': 'C23,C24,C19'}
+{'query_id': 'Q2', 'verse': 'انفال ۱', 'lexical_tfidf_p_at_3': 1.0, 'lexical_tfidf_top3': 'C19,C23,C22', 'semantic_ontology_p_at_3': 1.0, 'semantic_ontology_top3': 'C22,C24,C19', 'composite_p_at_3': 1.0, 'composite_top3': 'C22,C24,C19'}
+{'query_id': 'Q3', 'verse': 'مائده ۲', 'lexical_tfidf_p_at_3': 0.0, 'lexical_tfidf_top3': 'C6,C8,C10', 'semantic_ontology_p_at_3': 0.0, 'semantic_ontology_top3': 'C18,C20,C17', 'composite_p_at_3': 0.0, 'composite_top3': 'C18,C14,C20'}
+{'query_id': 'Q4', 'verse': 'شوری ۳۸', 'lexical_tfidf_p_at_3': 0.0, 'lexical_tfidf_top3': 'C17,C20,C23', 'semantic_ontology_p_at_3': 0.0, 'semantic_ontology_top3': 'C13,C12,C11', 'composite_p_at_3': 0.0, 'composite_top3': 'C23,C22,C13'}
+{'query_id': 'Q5', 'verse': 'حجرات ۱۱', 'lexical_tfidf_p_at_3': 0.3333333333333333, 'lexical_tfidf_top3': 'C23,C20,C24', 'semantic_ontology_p_at_3': 0.3333333333333333, 'semantic_ontology_top3': 'C20,C23,C18', 'composite_p_at_3': 0.3333333333333333, 'composite_top3': 'C20,C23,C18'}
+میانگین lexical_tfidf 0.4
+میانگین semantic_ontology 0.4666666666666667
+میانگین composite 0.4666666666666667
+یادآوری: semantic_ontology هستی‌شناسی مفهومیِ دستی است، نه مدل embedding ازپیش‌آموزش‌دیده.

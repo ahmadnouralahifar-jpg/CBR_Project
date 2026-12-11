@@ -1,0 +1,16 @@
+تعداد کل پرونده‌ها در پایگاه اولیه: 23
+تعداد پرونده‌های قابل مقایسه: 18
+توجه: C21 خارج از پایگاه اولیه و در فایل retained_cases.json نگهداری شده است.
+روش معنایی: بردار مفهومیِ واژه‌نامه‌محورِ دستی؛ نه embedding ازپیش‌آموزش‌دیده.
+
+سه پرونده برتر برای انفال ۴۶:
+1. C22 | نساء 59 | Semantic=0.800 | Topic=1.000 | Context=0.600 | Composite=0.780 | TF-IDF=0.053
+2. C19 | حجرات 9 | Semantic=0.447 | Topic=0.500 | Context=0.143 | Composite=0.366 | TF-IDF=0.032
+3. C24 | حجرات 9 | Semantic=0.447 | Topic=0.500 | Context=0.143 | Composite=0.366 | TF-IDF=0.066
+
+سه پرونده صبر برای مقایسه الزامی تمرین:
+C6 | آل‌عمران 200 | Semantic=0.316 | Topic=0.000 | Context=0.333 | Composite=0.258
+C8 | رعد 22 | Semantic=0.258 | Topic=0.000 | Context=0.333 | Composite=0.229
+C10 | زمر 10 | Semantic=0.316 | Topic=0.000 | Context=0.333 | Composite=0.258
+
+مرحله Retain: پرونده هدف پس از بازبینی در retained_cases.json ثبت شده؛ در initial cases.json نیست.

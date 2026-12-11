@@ -1,0 +1,11 @@
+﻿query_id,query_verse,method,top3_case_ids,relevant_in_top3,precision_at_3
+Q1,آل‌عمران ۱۰۳,semantic_only,"C23, C24, C22",2,0.6666666666666666
+Q1,آل‌عمران ۱۰۳,composite,"C23, C24, C22",2,0.6666666666666666
+Q2,انفال ۱,semantic_only,"C22, C24, C23",3,1.0
+Q2,انفال ۱,composite,"C22, C24, C23",3,1.0
+Q3,مائده ۴۲,semantic_only,"C16, C17, C20",3,1.0
+Q3,مائده ۴۲,composite,"C17, C16, C20",3,1.0
+Q4,بقره ۲۷۱,semantic_only,"C15, C14, C11",3,1.0
+Q4,بقره ۲۷۱,composite,"C15, C14, C11",3,1.0
+Q5,بقره ۴۵,semantic_only,"C10, C6, C8",3,1.0
+Q5,بقره ۴۵,composite,"C10, C8, C6",3,1.0

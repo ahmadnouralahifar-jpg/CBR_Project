@@ -1,0 +1,148 @@
+{
+  "initial_case_count": 23,
+  "heldout_case_count": 1,
+  "eligible_pool_count": 18,
+  "incomplete_case_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "core_complete_case_ids": [
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20"
+  ],
+  "supplementary_case_ids": [
+    "C22",
+    "C23",
+    "C24"
+  ],
+  "mean_precision_at_3": {
+    "lexical_tfidf": 0.4,
+    "semantic_ontology": 0.4666666666666667,
+    "composite": 0.4666666666666667
+  },
+  "queries": [
+    {
+      "id": "Q1",
+      "verse": "آل‌عمران ۱۰۳",
+      "text": "وحدت و پرهیز از تفرقه میان مؤمنان",
+      "topic": "social_unity",
+      "concepts": [
+        "unity",
+        "reconciliation",
+        "social_ethics"
+      ],
+      "context": [
+        "believers",
+        "brotherhood",
+        "division"
+      ]
+    },
+    {
+      "id": "Q2",
+      "verse": "انفال ۱",
+      "text": "اصلاح اختلاف، اطاعت و بازگرداندن انسجام میان مؤمنان",
+      "topic": "authority_conflict",
+      "concepts": [
+        "obedience",
+        "conflict",
+        "reconciliation",
+        "unity",
+        "authority"
+      ],
+      "context": [
+        "believers",
+        "authority",
+        "dispute",
+        "peace"
+      ]
+    },
+    {
+      "id": "Q3",
+      "verse": "مائده ۲",
+      "text": "همکاری و همیاری در نیکی و تقوا و پرهیز از همکاری در گناه و تجاوز",
+      "topic": "cooperation",
+      "concepts": [
+        "cooperation",
+        "social_ethics",
+        "justice",
+        "helping"
+      ],
+      "context": [
+        "community",
+        "collective_action",
+        "righteousness",
+        "avoid_aggression"
+      ]
+    },
+    {
+      "id": "Q4",
+      "verse": "شوری ۳۸",
+      "text": "مشورت و تصمیم‌گیری جمعی در امور جامعه",
+      "topic": "consultation",
+      "concepts": [
+        "consultation",
+        "unity",
+        "cooperation",
+        "charity"
+      ],
+      "context": [
+        "community",
+        "collective_decision",
+        "believers",
+        "participation"
+      ]
+    },
+    {
+      "id": "Q5",
+      "verse": "حجرات ۱۱",
+      "text": "اخلاق روابط اجتماعی و پرهیز از تمسخر، عیب‌جویی و لقب زشت",
+      "topic": "social_ethics",
+      "concepts": [
+        "social_ethics",
+        "unity",
+        "justice"
+      ],
+      "context": [
+        "community",
+        "respect",
+        "speech",
+        "believers"
+      ]
+    }
+  ],
+  "relevance_sets": {
+    "Q1": [
+      "C19",
+      "C23",
+      "C24"
+    ],
+    "Q2": [
+      "C19",
+      "C22",
+      "C23",
+      "C24"
+    ],
+    "Q3": [],
+    "Q4": [],
+    "Q5": [
+      "C23"
+    ]
+  },
+  "semantic_method": "manual domain ontology feature vectors; transparent proxy, not pretrained embedding"
+}
